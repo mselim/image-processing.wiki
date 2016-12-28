@@ -1,0 +1,2 @@
+Welcome to the image-processing wiki!
+This Project is based on Threading building blocks library, QMake and C++14
